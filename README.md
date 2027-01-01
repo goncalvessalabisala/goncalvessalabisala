@@ -29,22 +29,6 @@ I'm a software developer interested in building practical, scalable, and meaning
 
 ---
 
-## 🚀 Featured Project
-
-### PharmaSaaS
-
-A SaaS platform focused on pharmacy management.
-
-**Project goals:**
-- Organize pharmacy operations.
-- Manage products and inventory.
-- Support efficient business management.
-- Build a scalable software architecture.
-
-*Currently under development.*
-
----
-
 ## 🎯 Areas of Interest
 
 - Full-Stack Development
